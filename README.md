@@ -1,4 +1,4 @@
-# MonProjet - LZ Compression Algorithms
+LZ Compression Algorithms
 
 This project is a Haskell implementation of the Lempel-Ziv (LZ) family of lossless data compression algorithms. Specifically, it implements **LZ78** and **LZW** (Lempel-Ziv-Welch).
 
